@@ -39,7 +39,7 @@
   "dependencies": {
     "@stdlib/math-base-special-exp": "^0.2.5",
     "@stdlib/math-base-special-ln": "^0.2.5",
-    "@stdlib/types": "^0.5.1"
+    "@stdlib/types": "^0.6.0"
   },
   "devDependencies": {
     "@stdlib/assert-is-almost-same-value": "^0.1.1",
